@@ -7,6 +7,25 @@
 
 ---
 
+## 📸 Screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><strong>Home Page</strong></td>
+      <td align="center"><strong>Shop Page</strong></td>
+      <td align="center"><strong>Vendor Dashboard</strong></td>
+    </tr>
+    <tr>
+      <td><img src="images/home.png" alt="Home Page" width="300"/></td>
+      <td><img src="images/shop.png" alt="Shop Page" width="300"/></td>
+      <td><img src="images/vendor-dashboard.png" alt="Vendor Dashboard" width="300"/></td>
+    </tr>
+  </table>
+</div>
+
+---
+
 ## ✨ Features
 
 - **Multi-Vendor Architecture** — Multiple vendors can register, manage products, and sell on one platform

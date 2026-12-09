@@ -1,7 +1,7 @@
-# Contributing to GoCart
+# Contributing to TechMart
 
-Thank you for considering contributing to **GoCart**!
-We welcome contributions from everyone, whether it's fixing a bug, adding a new feature, or optimizing the codebase.
+Thank you for considering contributing to **TechMart**!
+We welcome contributions from everyone, whether it’s fixing a bug, adding a new feature, or optimizing the codebase.
 
 ---
 
@@ -67,4 +67,4 @@ Here are some areas where you can contribute:
 
 ---
 
-We're excited to see your contributions! 🚀
+We’re excited to see your contributions! 🚀

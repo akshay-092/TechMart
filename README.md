@@ -1,28 +1,14 @@
-<div align="center">
-  <h1>TechMart</h1>
-  <p>
-    A modern multi-vendor e-commerce platform built with Next.js 15 and Tailwind CSS.
-  </p>
-</div>
+# TechMart
+
+A modern multi-vendor e-commerce platform built with Next.js 15 and Tailwind CSS.
 
 ---
 
 ## 📸 Screenshots
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><strong>Home Page</strong></td>
-      <td align="center"><strong>Shop Page</strong></td>
-      <td align="center"><strong>Vendor Dashboard</strong></td>
-    </tr>
-    <tr>
-      <td><img src="images/home.png" alt="Home Page" width="300"/></td>
-      <td><img src="images/shop.png" alt="Shop Page" width="300"/></td>
-      <td><img src="images/vendor-dashboard.png" alt="Vendor Dashboard" width="300"/></td>
-    </tr>
-  </table>
-</div>
+| | | |
+|---|---|---|
+| ![Home](images/home.png) | ![Shop](images/shop.png) | ![Vendor Dashboard](images/vendor-dashboard.png) |
 
 ---
 
